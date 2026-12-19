@@ -104,4 +104,4 @@ python make_report.py          # tables in results/summary.md, figures in figure
 - Lawhern, V. J. et al. (2018). EEGNet: a compact convolutional neural network for EEG-based brain–computer interfaces. *Journal of Neural Engineering*, 15(5), 056013.
 - Hu, E. J. et al. (2022). LoRA: Low-rank adaptation of large language models. *ICLR 2022*.
 
-Code written with the help of an AI coding assistant. Author: Aayush Khatiwada.
+
