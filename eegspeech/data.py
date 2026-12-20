@@ -37,6 +37,7 @@ def build_cache(root, cache, tmin=1.0, tmax=3.5, sfreq=128.0):
             print(f"sub-{s:02d} ses-{ses:02d}: {len(ev)} trials", flush=True)
     np.savez(cache, X=np.concatenate(X), y=np.concatenate(y).astype(np.int64),
              cond=np.concatenate(cond), subj=np.concatenate(subj), sess=np.concatenate(sess))
+    Path(cache).parent.mkdir(parents=True, exist_ok=True)
 
 
 def load(cache, condition="inner", decim=2):
