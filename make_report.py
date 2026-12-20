@@ -83,5 +83,5 @@ for ax, cond in zip(axs, ("inner", "pronounced")):
 axs[0].set_ylabel("accuracy (%)"); axs[1].legend(fontsize=7, frameon=False)
 fig.tight_layout(); fig.savefig("figures/new_person_calibration.png", dpi=150)
 
-open("results/summary.md", "w").write("\n".join(L) + "\n")
+open("results/summary.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
 print("\n".join(L))
